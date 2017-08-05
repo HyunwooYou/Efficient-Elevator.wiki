@@ -1,7 +1,9 @@
 # Introduction
 ### Design Concept 
 1. 엘레베이터 -> 물방울 
-2. 
+2. 사용자 -> Waiting List를 통한 대기 인원 확인
+    - 물방울이 움직이는 것에 주안점을 두어 사용자 모션 생략  
+3. 배경 -> 바다를 배경으로한 이미지(시간을 두고 이미지 변경) 
 ![]()
 
 ### Why is This Elevator Efficient?
@@ -14,7 +16,7 @@
     - Single Thread로 동작 
     - Class 세분화 
     - Model, View, Control 분할 개발 
-
+<br> 
 
 ### FUNCTIONS
 1. 상황에 따른 세가지 모드 
