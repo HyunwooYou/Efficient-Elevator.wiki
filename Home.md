@@ -17,6 +17,7 @@
     - Single Thread로 동작 
     - Class 세분화 
     - Model, View, Control 분할 개발 
+<br>
 
 ### FUNCTIONS
 1. 상황에 따른 세가지 모드 
