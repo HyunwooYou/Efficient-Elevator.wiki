@@ -1,4 +1,4 @@
-## The mathematical formulas used in the application
+## Null
 
 ### 1. Null
 
