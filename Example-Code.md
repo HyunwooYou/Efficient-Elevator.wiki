@@ -1,9 +1,9 @@
 ## Null
 
-### 1. Null
+### 1. The method used to move the elevator
 
-- Null
-      
+- 
+
 	  /**
 	   * 탄 사람의 목적 층에 맞게 이동 int로 하면 층수만 표현
 	   * 엘레베이터 이동 속도를 조정하는 method 
@@ -45,12 +45,25 @@
 		return this.floor;
   	  }
 
+***
 ### 2. Null
 - Null
 
-       Null
-          Null
-         
-          Null
-      Null
+	  /*
+	   * 실제 기동 처리 메소드
+	   * 서버상에서 엘레베이터의 속도를 조정할 수있다.  
+	   */
+	  private void run() {
+		executorService.submit(() -> {
+			// 0.1초마다 갱신
+			while (true) {
+				EmptyElevatorStop();
+				elevatorMovingAndAddPerson();
+				callStateStopElevator();
+			
+				TimeUnit.MILLISECONDS.sleep(1000);
+								
+			}
+		});
+	  }
 
