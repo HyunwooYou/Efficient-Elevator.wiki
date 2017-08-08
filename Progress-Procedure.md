@@ -5,7 +5,7 @@
 ![]()
 <br><br><br>
 
-## Elevators Movement 
+## Elevator Movement 
 
 ![]()
 <br><br><br>
