@@ -10,7 +10,7 @@ Seabed(퇴근) 모드인 상태에서의 출발 층, 도착 층 입력 상황입
 ## Elevator Movement 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDhfODcg/MDAxNTAyMTYzNzA1MzA1.3Yq9kLaegpNVR6uisL0e02Sr6aolgAk0KOtZAiguVpQg.iqD_mfe0fkv5TzdsP1ZmxWLYxYQI9VmwZS4D_3FRdFcg.JPEG.gusdn1460/K-002.jpg?type=w740)
-출발 층, 도착 층을 고려하여 Normal Type 엘리베이터가 1층을 향합니다. 두개의 Normal 엘리베이터가 움직이는데, 두번째 Normal 엘리베이터는 첫번째 엘리베이터가 더 일찍 도착하는 것을 파악하여, 아래층으로 이동 중에 멈추게 됩니다. 
+출발 층, 도착 층을 고려하여 Normal Type 엘리베이터가 1층을 향합니다. 두개의 Normal 엘리베이터가 움직이는데, 두번째 Normal 엘리베이터는 첫번째 엘리베이터가 더 일찍 도착하는 것을 파악하여, 아래층으로 이동 중에 멈추게 됩니다. 첫번째 Normal 엘리베이터는 승객을 태우게 됩니다. 이때 우측 하단에 있는 Wait list에서 대기하던 승객이 리스트에서 제거됩니다. 
 <br><br><br>
 
 ## Move to the Arrival Floor 
