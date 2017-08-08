@@ -9,9 +9,9 @@
 	   * 엘레베이터 이동 속도를 조정하는 method 
 	   * >> this.floor += speed. 
 	   */
-	public float moving() {
-
-		if (persons.size() > 0 && this.floor % 10 == 0) { // 각 층에 도착하면
+	  public float moving() {
+  
+	  	if (persons.size() > 0 && this.floor % 10 == 0) { // 각 층에 도착하면
 			
 			// 내리는 사람이 있는지 판단. 
 			Boolean leavingPerson = persons.stream()
