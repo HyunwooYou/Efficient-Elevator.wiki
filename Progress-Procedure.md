@@ -3,8 +3,8 @@
 ## Enter the Departure Floor, Arrival Floor 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDhfNTAg/MDAxNTAyMTYzNzA1MDgy.NCddlRuhZAHyFX-rSFljZT_843E0_-QDXyxXej3Yrb0g.4RzRWwReS7oBZOtl-U6piVOi6T3tijmSTBH9nOEyPY4g.JPEG.gusdn1460/K-001.jpg?type=w740)
-Seabed(퇴근) 모드인 상태에서의 출발 층, 도착 층 입력 상황입니다. 출발 층은 1, 도착 층은 6입니다. Enter 버튼을 클릭함과 동시에
-5개의 엘리베이터 중에서 어떤 엘리베이터가 움직일지 서버에서 판단하게 됩니다. 
+Coast(퇴근) 모드인 상태에서의 출발 층, 도착 층 입력 상황입니다. 출발 층은 1, 도착 층은 6입니다. Enter 버튼을 클릭함과 동시에
+5개의 엘리베이터(물방울) 중에서 어떤 엘리베이터가 움직일지 서버에서 판단하게 됩니다. 
 <br><br><br>
 
 ## Elevator Movement 
@@ -16,11 +16,11 @@ Seabed(퇴근) 모드인 상태에서의 출발 층, 도착 층 입력 상황입
 ## Move to the Arrival Floor 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDhfOTEg/MDAxNTAyMTYzNzA1NDQy.w-i4APEECendLbZ3g1qQHSXB4HuHHOlVMQjCFT5Zrq8g.Zk7crGl3z9DxgXujQKFiHKqPmnFWTVAq3DxHtZD8rYog.JPEG.gusdn1460/K-003.jpg?type=w740)
-Null
+1층부터 6층까지 엘리베이터가 움직입니다. 
 <br><br><br>
 
 ## Move to the Elevator Default Position 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDhfMTc0/MDAxNTAyMTYzNzA1NTg1.i8L_5CPByvoZZVJFtogLSfWBFLaL-NB6nHvqMoECAtog.4wwxBa4y75cjNoUa2qPjIi9a_pBtzUdJAmvIrSPJ0QQg.JPEG.gusdn1460/K-004.jpg?type=w740)
-Null
+현재 모드는 Coast(퇴근)임으로 6층에 승객을 내린 뒤에 5층으로 엘리베이터가 이동합니다. Coast 모드에서는 Normal 엘리베이터가 승객을 내린 뒤에 5층으로 움직입니다.  
 <br><br><br>
