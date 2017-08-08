@@ -43,8 +43,11 @@
   	}
 
 ***
-### 2. Null
+### 2. Single-thread elevator engine
 
+	private List<Elevator> elevators;		// 엘레베이터 집합 
+	private List<Person> waitingPersons;	// 기다리고 있는 사람들  
+	private ExecutorService executorService;
 	/*
 	 * 실제 기동 처리 메소드
 	 * 서버상에서 엘레베이터의 속도를 조정할 수있다.  
