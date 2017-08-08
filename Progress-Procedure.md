@@ -1,17 +1,21 @@
 
 
-## Null
+## Enter the Departure Floor, Arrival Floor 
 
 ![]()
 <br><br><br>
 
-## Null
+## Optimal Elevator Movement 
 
 ![]()
 <br><br><br>
 
-## Null
+## Move to the Arrival Floor 
 
 ![]()
 <br><br><br>
 
+## Move to the Elevator Default Position 
+
+![]()
+<br><br><br>
