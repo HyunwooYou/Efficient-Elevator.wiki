@@ -22,5 +22,5 @@ Coast(퇴근) 모드인 상태에서의 출발 층, 도착 층 입력 상황입�
 ## Move to the Elevator Default Position 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDhfMTc0/MDAxNTAyMTYzNzA1NTg1.i8L_5CPByvoZZVJFtogLSfWBFLaL-NB6nHvqMoECAtog.4wwxBa4y75cjNoUa2qPjIi9a_pBtzUdJAmvIrSPJ0QQg.JPEG.gusdn1460/K-004.jpg?type=w740)
-현재 모드는 Coast(퇴근)임으로 6층에 승객을 내린 뒤에 5층으로 엘리베이터가 이동합니다. Coast 모드에서는 Normal 엘리베이터가 승객을 내린 뒤에 5층으로 움직입니다.  
+현재 모드는 Coast(퇴근)임으로 6층에 승객을 내린 뒤에 5층으로 엘리베이터가 이동합니다. Coast 모드에서는 Normal 엘리베이터가 승객을 내린 뒤에 5층으로 움직입니다. Seabed(출근) 모드에서는 Normal 엘리베이터의 Default 위치는 1층으로 변경됩니다. 
 <br><br><br>
