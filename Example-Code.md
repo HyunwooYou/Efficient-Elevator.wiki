@@ -5,10 +5,10 @@
 - Null
       
      	/**
-	 * 탄 사람의 목적 층에 맞게 이동 int로 하면 층수만 표현
-	 * 엘레베이터 이동 속도를 조정하는 method 
-	 * >> this.floor += speed. 
-	 */
+	  * 탄 사람의 목적 층에 맞게 이동 int로 하면 층수만 표현
+	  * 엘레베이터 이동 속도를 조정하는 method 
+	  * >> this.floor += speed. 
+	  */
 	public float moving() {
 
 		if (persons.size() > 0 && this.floor % 10 == 0) { // 각 층에 도착하면
