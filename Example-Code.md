@@ -49,11 +49,11 @@
 ### 2. Null
 - Null
 
-	  /*
-	   * 실제 기동 처리 메소드
-	   * 서버상에서 엘레베이터의 속도를 조정할 수있다.  
-	   */
-	  private void run() {
+	/*
+	 * 실제 기동 처리 메소드
+	 * 서버상에서 엘레베이터의 속도를 조정할 수있다.  
+	 */
+        private void run() {
 		executorService.submit(() -> {
 			// 0.1초마다 갱신
 			while (true) {
@@ -65,5 +65,5 @@
 								
 			}
 		});
-	  }
+	}
 
