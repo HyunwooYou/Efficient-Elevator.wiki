@@ -4,7 +4,6 @@
 
 - Null
       
-`	
 
 	public float moving() {
 
