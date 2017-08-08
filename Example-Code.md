@@ -1,7 +1,7 @@
 ## Null
 
 ### 1. The method used to move the elevator
-
+- jfi
 
 	/**
 	 * 탄 사람의 목적 층에 맞게 이동 int로 하면 층수만 표현
