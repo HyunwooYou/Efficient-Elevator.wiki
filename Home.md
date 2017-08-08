@@ -2,7 +2,6 @@
 ### Design Concept 
 1. 엘레베이터 -> 물방울 
 2. 사용자 -> Waiting List를 통한 대기 인원 확인
-    - 물방울이 움직이는 것에 주안점을 두어 사용자 모션 생략  
 3. 배경 -> 바다를 배경으로한 이미지(시간을 두고 이미지 변경) 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDVfMTE3/MDAxNTAxOTA4Nzg4NDUz.tioW1LcmszS1Qjp3HQEQRB4E8Gfs5LUYObmYQoHzg34g.J3twQK7-BCTlk1pdnplRx4akoCrWERHyfSNxLGe0rwwg.JPEG.gusdn1460/K-001.jpg?type=w740)
