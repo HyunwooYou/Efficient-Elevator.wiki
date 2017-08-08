@@ -16,7 +16,7 @@ Coast(퇴근) 모드인 상태에서의 출발 층, 도착 층 입력 상황입�
 ## Move to the Arrival Floor 
 
 ![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDhfOTEg/MDAxNTAyMTYzNzA1NDQy.w-i4APEECendLbZ3g1qQHSXB4HuHHOlVMQjCFT5Zrq8g.Zk7crGl3z9DxgXujQKFiHKqPmnFWTVAq3DxHtZD8rYog.JPEG.gusdn1460/K-003.jpg?type=w740)
-1층부터 6층까지 엘리베이터가 움직입니다. 
+1층부터 6층까지 엘리베이터가 움직입니다. 이때 다른 요청이 발생되면, 대기하고 있던 엘리베이터가 사용자가 있는 출발 층으로 이동합니다. 
 <br><br><br>
 
 ## Move to the Elevator Default Position 
